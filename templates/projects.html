@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  {% include 'navbar.html' %}
+
+  <section>
+    <h2>Projects</h2>
+
+    <!-- Project 1 -->
+    <div class="project">
+      
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio built with Flask and HTML/CSS showcasing projects, skills, and achievements.</p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project">
+      
+      <h3>Crop Prediction using Machine Learning</h3>
+      <p>
+        Developed a machine learning model to predict the most suitable crop based on soil conditions,
+        rainfall, temperature, and other parameters. It helps farmers improve productivity by choosing
+        the right crop for their land.
+      </p>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project">
+      
+      <h3>Air Canvas using OpenCV</h3>
+      <p>
+        Created a virtual drawing application where users can draw in the air using hand gestures tracked
+        through a webcam. OpenCV is used for real-time hand detection and color tracking, making it an
+        interactive computer vision project.
+      </p>
+    </div>
+    
+  </section>
+</body>
+</html>
+
